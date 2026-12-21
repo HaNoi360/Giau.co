@@ -1,0 +1,13 @@
+User-agent: *
+Disallow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+Sitemap: https://GiauCo.HoTay.net/sitemap.xml
